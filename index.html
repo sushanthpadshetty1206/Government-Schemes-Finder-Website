@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Government Schemes Finder 🇮🇳</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay">
+      <nav class="navbar">
+        <h1><span class="chakra">🟦</span> Govt Schemes Portal</h1>
+      </nav>
+      <div class="hero-content">
+        <h2>Empowering Every Citizen of India</h2>
+        <p>Discover schemes crafted for you — Women, Youth, Farmers & more</p>
+        <input type="text" id="searchInput" placeholder="Search for schemes (e.g., Women, Farmers)" />
+      </div>
+    </div>
+  </header>
+
+  <section class="filters">
+    <button onclick="filterSchemes('All')">All</button>
+    <button onclick="filterSchemes('Youth')">Youth</button>
+    <button onclick="filterSchemes('Women')">Women</button>
+    <button onclick="filterSchemes('Farmers')">Farmers</button>
+  </section>
+
+  <main class="scheme-container" id="schemeContainer">
+    <!-- Cards loaded via JS -->
+  </main>
+
+  <footer>
+    <p>🇮🇳 Made with pride in India | &copy; 2025 Schemes Portal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
